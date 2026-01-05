@@ -2,6 +2,4 @@ My name is Godspower Okechukwu, I am a mix and mastering enginer and I am excite
 
 You can find more about me in my about.md file
 
-##"Projects-DevOps Lab 1"
-
-## Projects- Git Basisc"
+"## Projects- DevOps Lab 1"
